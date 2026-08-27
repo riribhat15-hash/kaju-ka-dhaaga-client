@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaju ka Dhaaga - Handcrafted Catalog</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..800;1,400..800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Top Navigation Bar -->
+    <nav class="top-nav" id="topNav">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">
+                <img src="logo/logo.png" alt="Kaju ka Dhaaga Logo" class="nav-logo-icon">
+                <span class="nav-title-en">Kaju ka Dhaaga</span>
+            </a>
+            <div class="nav-actions">
+                <a href="#productGrid" class="nav-link">Catalog</a>
+                <a href="#aboutSection" class="nav-link">Our Story</a>
+                <a href="https://www.instagram.com/kajukadhaaga?igsi=bmtsb2k5NjhpbjJu&utm_source=qr" target="_blank"
+                    rel="noopener" class="nav-social-link" title="Instagram" aria-label="Instagram">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com/share/19XdkCur3L/?mibextid=wwXIfr" target="_blank" rel="noopener"
+                    class="nav-social-link" title="Facebook" aria-label="Facebook">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+                <a href="https://wa.me/919073345342?text=Hi%2C%20I%27m%20interested%20in%20custom%20pieces%20from%20Kaju%20ka%20Dhaaga"
+                    target="_blank" rel="noopener" class="nav-btn-contact">
+                    <span>WhatsApp Inquiry</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Aesthetic Hero Section with Prominently Visible Background & Logo -->
+    <header class="site-header hero-section" id="heroHeader">
+        <div class="hero-bg-overlay"></div>
+
+        <div class="hero-content">
+            <div class="hero-card-glass">
+                <!-- Brand Logo Crest -->
+                <div class="brand-crest-wrapper">
+                    <div class="brand-crest-glow"></div>
+                    <div class="brand-crest">
+                        <img src="logo/logo.png" alt="Kaju ka Dhaaga Brand Emblem" class="brand-logo-img">
+                    </div>
+                </div>
+
+                <!-- Brand Typography -->
+                <h1 class="hero-main-title">Kaju ka Dhaaga</h1>
+                <p class="hero-tagline">Intricate tatting, crochet &amp; embroidery handcrafted for everyday essentials
+                </p>
+
+                <!-- Brand Highlights / Chips -->
+                <div class="hero-chips">
+                    <div class="hero-chip">
+                        <span class="chip-icon">🧵</span>
+                        <span>100% Handcrafted</span>
+                    </div>
+                    <div class="hero-chip">
+                        <span class="chip-icon">✨</span>
+                        <span>Tatting &amp; Embroidery</span>
+                    </div>
+                    <div class="hero-chip">
+                        <span class="chip-icon">🌿</span>
+                        <span>Pure Cotton &amp; Fine Fabric</span>
+                    </div>
+                    <div class="hero-chip">
+                        <span class="chip-icon">🎁</span>
+                        <span>Thoughtful Gifting</span>
+                    </div>
+                </div>
+
+                <!-- Search & Interactive Filters Container -->
+                <div class="controls-container">
+                    <div class="search-box-wrapper">
+                        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input type="text" id="searchInput"
+                            placeholder="Search collection (e.g., coasters, doily, daayra, jhola, sheesha, rangoli)..."
+                            aria-label="Search collection">
+                        <button class="search-clear-btn" id="searchClearBtn" aria-label="Clear search"
+                            style="display: none;">&times;</button>
+                    </div>
+                    <div class="filter-buttons" role="tablist" aria-label="Product categories">
+                        <button class="filter-btn active" data-filter="all">All Creations</button>
+                        <button class="filter-btn" data-filter="Coasters">Coasters</button>
+                        <button class="filter-btn" data-filter="Home Decor">Home Decor</button>
+                        <button class="filter-btn" data-filter="Accessories">Accessories</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="catalog-container">
+        <div class="grid-catalog" id="productGrid">
+
+            <!-- FOLDER: daayra (grey) -->
+            <div class="product-card" data-category="Home Decor" data-name="daayra (grey)">
+                <div class="image-wrapper carousel" data-carousel>
+                    <div class="carousel-track">
+                        <div class="carousel-slide">
+                            <img src="images/daayra (grey)/frame_doily.jpeg" alt="daayra (grey) - frame_doily"
+                                loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/daayra (grey)/frame_doily1.jpeg" alt="daayra (grey) - frame_doily1"
+                                loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/daayra (grey)/frame_doily2.jpeg" alt="daayra (grey) - frame_doily2"
+                                loading="lazy">
+                        </div>
+                    </div>
+                    <button class="carousel-btn prev" aria-label="Previous image">&#10094;</button>
+                    <button class="carousel-btn next" aria-label="Next image">&#10095;</button>
+                    <div class="carousel-dots"></div>
+                    <div class="carousel-badge">3 Photos</div>
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Home Decor</span>
+                    <h3 class="product-name">daayra (grey)</h3>
+                    <p class="product-dimensions">Hand-tatted circular lace doily in framed display &bull; 3 photos</p>
+                </div>
+            </div>
+
+            <!-- FOLDER: handkerchiefs -->
+            <div class="product-card" data-category="Accessories" data-name="handkerchiefs">
+                <div class="image-wrapper carousel" data-carousel>
+                    <div class="carousel-track">
+                        <div class="carousel-slide">
+                            <img src="images/handkerchiefs/Screenshot 2026-08-27 at 12.23.22 PM.png"
+                                alt="handkerchiefs - detail view 1" loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/handkerchiefs/Screenshot 2026-08-27 at 12.24.59 PM.png"
+                                alt="handkerchiefs - detail view 2" loading="lazy">
+                        </div>
+                    </div>
+                    <button class="carousel-btn prev" aria-label="Previous image">&#10094;</button>
+                    <button class="carousel-btn next" aria-label="Next image">&#10095;</button>
+                    <div class="carousel-dots"></div>
+                    <div class="carousel-badge">2 Photos</div>
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Accessories</span>
+                    <h3 class="product-name">handkerchiefs</h3>
+                    <p class="product-dimensions">Fine needlework embroidered motifs with delicate hand-tatted lace
+                        edging &bull; 2 photos</p>
+                </div>
+            </div>
+
+            <!-- FOLDER: round coasters -->
+            <div class="product-card" data-category="Coasters" data-name="round coasters">
+                <div class="image-wrapper carousel" data-carousel>
+                    <div class="carousel-track">
+                        <div class="carousel-slide">
+                            <img src="images/round coasters/coasters_main.jpeg" alt="round coasters - coasters_main"
+                                loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/round coasters/coasters1.jpeg" alt="round coasters - coasters1"
+                                loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/round coasters/coasters2.jpeg" alt="round coasters - coasters2"
+                                loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/round coasters/cream_coaster.jpeg" alt="round coasters - cream_coaster"
+                                loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/round coasters/green_coaster.jpeg" alt="round coasters - green_coaster"
+                                loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/round coasters/pink_coaster.jpeg" alt="round coasters - pink_coaster"
+                                loading="lazy">
+                        </div>
+                    </div>
+                    <button class="carousel-btn prev" aria-label="Previous image">&#10094;</button>
+                    <button class="carousel-btn next" aria-label="Next image">&#10095;</button>
+                    <div class="carousel-dots"></div>
+                    <div class="carousel-badge">6 Photos</div>
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Coasters</span>
+                    <h3 class="product-name">round coasters</h3>
+                    <p class="product-dimensions">Set of artisan hand-tatted round lace coasters &bull; 6 photos</p>
+                </div>
+            </div>
+
+            <!-- FOLDER: square coasters -->
+            <div class="product-card" data-category="Coasters" data-name="square coasters">
+                <div class="image-wrapper carousel" data-carousel>
+                    <div class="carousel-track">
+                        <div class="carousel-slide">
+                            <img src="images/square coasters/square_coaster.jpeg" alt="square coasters - square_coaster"
+                                loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/square coasters/square_coaster1.jpeg"
+                                alt="square coasters - square_coaster1" loading="lazy">
+                        </div>
+                    </div>
+                    <button class="carousel-btn prev" aria-label="Previous image">&#10094;</button>
+                    <button class="carousel-btn next" aria-label="Next image">&#10095;</button>
+                    <div class="carousel-dots"></div>
+                    <div class="carousel-badge">2 Photos</div>
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Coasters</span>
+                    <h3 class="product-name">square coasters</h3>
+                    <p class="product-dimensions">Set of artisan hand-tatted geometric square lace coasters &bull; 2
+                        photos</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: chakri.png -->
+            <div class="product-card" data-category="Home Decor" data-name="chakri">
+                <div class="image-wrapper standalone">
+                    <img src="images/chakri.png" alt="chakri" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Home Decor</span>
+                    <h3 class="product-name">chakri</h3>
+                    <p class="product-dimensions">Intricate concentric wheel-motif hand-tatted lace doily</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: chatuskon.png -->
+            <div class="product-card" data-category="Home Decor" data-name="chatuskon">
+                <div class="image-wrapper standalone">
+                    <img src="images/chatuskon.png" alt="chatuskon" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Home Decor</span>
+                    <h3 class="product-name">chatuskon</h3>
+                    <p class="product-dimensions">Four-cornered geometric artisan hand-tatted lace doily</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: daisy.png -->
+            <div class="product-card" data-category="Home Decor" data-name="daisy">
+                <div class="image-wrapper standalone">
+                    <img src="images/daisy.png" alt="daisy" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Home Decor</span>
+                    <h3 class="product-name">daisy</h3>
+                    <p class="product-dimensions">Botanical daisy motif handcrafted in fine tatting lace</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: jantar mantar.png -->
+            <div class="product-card" data-category="Home Decor" data-name="jantar mantar">
+                <div class="image-wrapper standalone">
+                    <img src="images/jantar mantar.png" alt="jantar mantar" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Home Decor</span>
+                    <h3 class="product-name">jantar mantar</h3>
+                    <p class="product-dimensions">Architectural heritage-inspired intricate tatting lace doily</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: Kaju ka jhola (1).png -->
+            <div class="product-card" data-category="Accessories" data-name="Kaju ka jhola (1)">
+                <div class="image-wrapper standalone">
+                    <img src="images/Kaju ka jhola (1).png" alt="Kaju ka jhola (1)" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Accessories</span>
+                    <h3 class="product-name">Kaju ka jhola (1)</h3>
+                    <p class="product-dimensions">Handcrafted woven tote bag with bespoke tatting motifs &amp; lace
+                        trims</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: Kaju ka jhola (2).png -->
+            <div class="product-card" data-category="Accessories" data-name="Kaju ka jhola (2)">
+                <div class="image-wrapper standalone">
+                    <img src="images/Kaju ka jhola (2).png" alt="Kaju ka jhola (2)" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Accessories</span>
+                    <h3 class="product-name">Kaju ka jhola (2)</h3>
+                    <p class="product-dimensions">Handcrafted woven tote bag adorned with hand-tatted floral motifs</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: Kaju ka jhola (3).png -->
+            <div class="product-card" data-category="Accessories" data-name="Kaju ka jhola (3)">
+                <div class="image-wrapper standalone">
+                    <img src="images/Kaju ka jhola (3).png" alt="Kaju ka jhola (3)" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Accessories</span>
+                    <h3 class="product-name">Kaju ka jhola (3)</h3>
+                    <p class="product-dimensions">Handcrafted woven tote bag with bespoke tatting motifs &amp; lace
+                        trims</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: ludo.png -->
+            <div class="product-card" data-category="Home Decor" data-name="ludo">
+                <div class="image-wrapper standalone">
+                    <img src="images/ludo.png" alt="ludo" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Home Decor</span>
+                    <h3 class="product-name">ludo</h3>
+                    <p class="product-dimensions">Traditional Indian game-board motif hand-tatted lace doily</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: nanhi.png -->
+            <div class="product-card" data-category="Home Decor" data-name="nanhi">
+                <div class="image-wrapper standalone">
+                    <img src="images/nanhi.png" alt="nanhi" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Home Decor</span>
+                    <h3 class="product-name">nanhi</h3>
+                    <p class="product-dimensions">Petite delicate hand-tatted heirloom lace doily</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: phool (pink and blue).png -->
+            <div class="product-card" data-category="Home Decor" data-name="phool (pink and blue)">
+                <div class="image-wrapper standalone">
+                    <img src="images/phool (pink and blue).png" alt="phool (pink and blue)" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Home Decor</span>
+                    <h3 class="product-name">phool (pink and blue)</h3>
+                    <p class="product-dimensions">Dual-tone floral hand-tatted lace doily in blush pink &amp; powder
+                        blue</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: phool (white and beige).png -->
+            <div class="product-card" data-category="Home Decor" data-name="phool (white and beige)">
+                <div class="image-wrapper standalone">
+                    <img src="images/phool (white and beige).png" alt="phool (white and beige)" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Home Decor</span>
+                    <h3 class="product-name">phool (white and beige)</h3>
+                    <p class="product-dimensions">Classic dual-tone floral hand-tatted lace doily in ivory &amp; warm
+                        beige</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: rangoli (green).jpeg -->
+            <div class="product-card" data-category="Home Decor" data-name="rangoli (green)">
+                <div class="image-wrapper standalone">
+                    <img src="images/rangoli (green).jpeg" alt="rangoli (green)" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Home Decor</span>
+                    <h3 class="product-name">rangoli (green)</h3>
+                    <p class="product-dimensions">Traditional festive rangoli motif handcrafted in green tatting lace
+                    </p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: sheesha (grey).jpeg -->
+            <div class="product-card" data-category="Home Decor" data-name="sheesha (grey)">
+                <div class="image-wrapper standalone">
+                    <img src="images/sheesha (grey).jpeg" alt="sheesha (grey)" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Home Decor</span>
+                    <h3 class="product-name">sheesha (grey)</h3>
+                    <p class="product-dimensions">Handcrafted tatting lace doily with integrated traditional mirror-work
+                        in smoke grey</p>
+                </div>
+            </div>
+
+            <!-- STANDALONE: sheesha (teal).png -->
+            <div class="product-card" data-category="Home Decor" data-name="sheesha (teal)">
+                <div class="image-wrapper standalone">
+                    <img src="images/sheesha (teal).png" alt="sheesha (teal)" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-type">Home Decor</span>
+                    <h3 class="product-name">sheesha (teal)</h3>
+                    <p class="product-dimensions">Handcrafted tatting lace doily with integrated traditional mirror-work
+                        in rich teal</p>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noResults" class="no-results" style="display: none;">No matching pieces found in our collection.</p>
+    </main>
+
+    <!-- Lightbox Zoom Modal with Multi-photo Navigation -->
+    <div id="imageModal" class="modal" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+        <span class="close-modal" title="Close (Esc)">&times;</span>
+        <button class="modal-nav modal-prev" id="modalPrev" aria-label="Previous photo">&#10094;</button>
+        <button class="modal-nav modal-next" id="modalNext" aria-label="Next photo">&#10095;</button>
+        <div class="modal-content-container">
+            <img class="modal-content" id="modalImage" alt="Enlarged view">
+            <div class="modal-caption" id="modalCaption">
+                <span class="modal-item-title" id="modalTitle"></span>
+                <span class="modal-item-counter" id="modalCounter"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Brand Story / Craft Highlight Section -->
+    <section class="about-section" id="aboutSection">
+        <div class="about-card">
+            <div class="about-logo-mark">
+                <img src="logo/logo.png" alt="Kaju ka Dhaaga Brand Emblem" class="about-logo-img">
+            </div>
+            <div class="about-text-content">
+                <span class="section-label">Our Story &bull; Heritage &amp; Craft</span>
+                <h2 class="about-title">Story of Kaju ka Dhaaga</h2>
+                <p class="about-desc">
+                    We, at <strong>Kaju Ka Dhaaga</strong>, invite you to experience intricate artistry of tatting and
+                    embroidery and add them to your everyday essentials. From delicate doilies to versatile tote bags,
+                    daily-use table mats to intricately-crafted laces, timeless handkerchiefs and much more. A memorable
+                    gift for your family, friends, and most importantly yourself.
+                </p>
+                <p class="about-desc-secondary">
+                    Explore the exquisite craftsmanship and heritage of tatting and embroidery rethought for modern
+                    times.
+                </p>
+                <div class="about-features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">✨</div>
+                        <div class="feature-info">
+                            <h4>Intricate Artistry</h4>
+                            <p>Hand-knotted tatting &amp; fine embroidery</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🌿</div>
+                        <div class="feature-info">
+                            <h4>Everyday Essentials</h4>
+                            <p>From table mats &amp; doilies to tote bags</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🎁</div>
+                        <div class="feature-info">
+                            <h4>Memorable Gifts</h4>
+                            <p>For family, friends &amp; yourself</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Footer with Background Image & Social Links -->
+    <footer class="site-footer" id="contactFooter">
+        <div class="footer-backdrop"></div>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo-wrap">
+                    <img src="logo/logo.png" alt="Kaju ka Dhaaga" class="footer-logo">
+                </div>
+                <h3 class="footer-brand-title">Kaju ka Dhaaga</h3>
+                <p class="footer-brand-subtitle">Handcrafted Tatting, Crochet &amp; Embroidery</p>
+            </div>
+
+            <div class="footer-contact-box">
+                <h4>Get in Touch &amp; Custom Orders</h4>
+                <p>Reach out to us on WhatsApp or connect with us on social media:</p>
+
+                <div class="footer-actions">
+                    <a href="https://wa.me/919073345342?text=Hi%2C%20I%27m%20interested%20in%20custom%20pieces%20from%20Kaju%20ka%20Dhaaga"
+                        target="_blank" rel="noopener" class="contact-btn whatsapp-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                        </svg>
+                        <span>WhatsApp (+91 90733 45342)</span>
+                    </a>
+
+                    <div class="social-links-row">
+                        <a href="https://www.instagram.com/kajukadhaaga?igsi=bmtsb2k5NjhpbjJu&utm_source=qr"
+                            target="_blank" rel="noopener" class="social-btn instagram-btn"
+                            title="Follow us on Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                            <span>Instagram (@kajukadhaaga)</span>
+                        </a>
+                        <a href="https://www.facebook.com/share/19XdkCur3L/?mibextid=wwXIfr" target="_blank"
+                            rel="noopener" class="social-btn facebook-btn" title="Follow us on Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                            <span>Facebook</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <p class="copyright">&copy; 2026 Kaju ka Dhaaga. All rights reserved. Handcrafted with love.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
